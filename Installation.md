@@ -1,3 +1,7 @@
+## How to install the configurator
+
+This section will be filled once the configurator is released.
+
 ## How to install the Serial Drivers
 
 All CATS flight computers utilize the STM32 Virtual Com Port (VCP) library. This allows the Microcontroller to communicate with your Computer over a CDC Serial implementation. Often the Computer recognizes the board and installs the needed drivers automatically.
@@ -27,9 +31,6 @@ In order to flash new firmware the DFU driver is needed. This can be achieved qu
 1. Get the latest STM32CubeProgrammer from ST: https://www.st.com/en/development-tools/stm32cubeprog.html#get-software
 1. Unpack the .zip file
 1. Run the setup
-## How to install the configurator
-
-This section will be filled once the configurator is released.
 
 ## How to flash new firmware to the board
 
