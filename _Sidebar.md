@@ -9,8 +9,8 @@
 
 # Hardware
 
- - [CATS One]()
- - [Telemetry]()
+ - [CATS One](CATS-One)
+ - [Telemetry](CATS_Telemetry)
 
 # Software
 
