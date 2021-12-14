@@ -23,6 +23,6 @@ At each transission the corresponding event is thrown. The event can be freely c
 
 ## Preprocessing
 
-![](https://github.com/catsystems/cats-docs/blob/main/concepts/v2/preprocess.svg)
+
 
 
