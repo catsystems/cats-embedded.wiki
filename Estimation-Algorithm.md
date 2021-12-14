@@ -37,5 +37,18 @@ The preprocessing of the sensor data before inserting the measured height above 
 The linear acceleration and measured height are then written into a global variable where the state estimation task can grab them to compute height and velocity.
 
 
-The sensor read Task
+## State Estimation
+
+The state estimation task is responsible to compute velocity and height which are needed by the fsm task to compute the current flight phase. For this a simple linear kalman filter is implemented. We assume the following equations for the prediction step:
+
+![](https://github.com/catsystems/cats-docs/blob/main/concepts/v2/kf_prediction.PNG)
+
+and the following equation for the update step:
+
+![](https://github.com/catsystems/cats-docs/blob/main/concepts/v2/kf_update.PNG)
+
+By then discretizing the equations and using the standard linear kalman filter equations we get the corresponding filter. 
+
+The output of the kalman filter are then written back into global variables for the FSM task to use.
+
 
