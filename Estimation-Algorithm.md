@@ -23,6 +23,19 @@ At each transission the corresponding event is thrown. The event can be freely c
 
 ## Preprocessing
 
+The preprocessing of the sensor data before inserting the measured height above ground level and acceleration in z direction into the kalman filter is done in the following way. It is important to note here that the preprocessing is done in an individual task and that the following illustration is done in this task.
+
 ![](https://github.com/catsystems/cats-docs/blob/main/concepts/v2/preprocess.svg)
 
+1. Get Raw Sensor Values: Save the raw sensor values from the global variable (written by the sensor read task) locally in the preprocessing task.
+2. Eliminate faulty Sensors: By doing sanity checks (out of bounds, freezing) on the sensors, faulty ones should be discarded. Sensors can be disabled but also reenabled if the sensor elimination decides so.
+3. Average Sensors and Convert to SI units: To reduce computational burden the sensor values are averaged already here by using the sensor elimination data. Only non-eliminated sensors are averaged. Then the raw sensor values are converted to SI units.
+4. Calibrate z direction: This unit is only called when a FSM transmission from MOVING to READY is detected. This unit computes the "up" direction by comparing the current linear acceleration measurement to gravity. Its output is an angle and axis which now define the z direction of the rocket.
+5. Transform Data: By using the calibration data the linear acceleration is transformed to the correct coordinate frame. Also, the measured pressure is transformed to the correct height by using the barometric formula.
+6. Median Filter Data: The measured height and linear acceleration in z direction are now median filtered with a filter length of 9 to reduce spikes in measurements.
+
+The linear acceleration and measured height are then written into a global variable where the state estimation task can grab them to compute height and velocity.
+
+
+The sensor read Task
 
