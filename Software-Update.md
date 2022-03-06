@@ -14,4 +14,4 @@
 1. Hit Start Programm..
 1. When the programming was successful unplug the board
 
-Pictures and further explanation will follow for boards without a BOOT button.
+Pictures and further explanation will follow.
