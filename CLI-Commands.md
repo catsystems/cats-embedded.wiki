@@ -2,6 +2,7 @@
 
 | Command  | Description |
 | ------------- | ------------- |
+| bl | Put the board into DFU mode  |
 | cd  | Change the current working directory  |
 | config  | Prints the flight config in a human readable form  |
 | defaults | Resets to default settings and reboots the computer |
