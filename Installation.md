@@ -1,6 +1,6 @@
 ## How to install the configurator
 
-This section will be filled once the configurator is released.
+Get the latest version of the configurator here:
 
 ## How to install the Serial Drivers
 
