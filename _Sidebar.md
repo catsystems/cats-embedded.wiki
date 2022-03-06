@@ -3,6 +3,7 @@
 # Getting Started
 
  - [Installation](Installation)
+ - [Software Update](Software-Update)
  - [About Us](About-Us)
  - [Open Source](Open-Source)
  - [FAQ](FAQ)
