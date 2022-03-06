@@ -1,6 +1,7 @@
 ## How to install the configurator
 
 Get the latest version of the configurator here: https://github.com/catsystems/cats-configurator/releases
+
 Windows, Linux and MacOS is supported.
 
 ## How to install the Serial Drivers
