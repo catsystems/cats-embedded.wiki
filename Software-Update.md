@@ -8,10 +8,9 @@
 1. Select USB from the drop down menu
 1. Select USB1 in the Port drop down menu
 1. Hit Connect
-1. Click on the Programming Icon
-1. Hit Browse and select the binary file you downloaded
-1. Make sure Verify after programming is selected
-1. Hit Start Programm..
-1. When the programming was successful unplug the board
+1. Click on the small + symbol next to Device Memory
+1. Select the hex file
+1. Hit Start Download
+1. Disconnect and unplug the board
 
 Pictures and further explanation will follow.
