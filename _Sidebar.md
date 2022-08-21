@@ -10,8 +10,8 @@
 
 # Hardware
 
- - [CATS Orion](CATS-One)
- - [Telemetry](CATS_Telemetry)
+ - [CATS Orion](CATS-Orion)
+ - [CATS Vega](CATS-Vega)
 
 # Software
 
