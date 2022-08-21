@@ -1,6 +1,6 @@
 # Software
 
-The CATS software is based on freeRTOS. Every Task is running with 100 Hz.
+The CATS software is based on FreeRTOS. Every Task is running with 100 Hz.
 
 ## High-Level Overview
 
