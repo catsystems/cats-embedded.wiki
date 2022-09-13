@@ -1,6 +1,6 @@
 ## How to flash new firmware to the board
 
-1. Get the latest code firmware here: https://github.com/catsystems/cats-embedded/releases
+1. Get the latest firmware code here: https://github.com/catsystems/cats-embedded/releases
 1. Connect the board with the configurator and go to the cli tab
 1. Put the board in DFU mode, by sending the command `bl`
 1. The board should automatically disconnect and start the bootloader
