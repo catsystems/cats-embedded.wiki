@@ -1,5 +1,3 @@
-# Welcome to the CATS Wiki!
-
 Here you can find all documentation you will need to understand the CATS Soft- and Hardware and how to configure your CATS flight computer for your rocket. You are currently on the CATS Embedded repository. Here, the whole embedded code of the CATS software is placed. If you want to check out the telemetry code, go to cats-telemetry. To plot your data after a flight go to cats-logs. 
 
 This wiki is subdivided into six parts:
