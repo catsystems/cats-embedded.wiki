@@ -1,7 +1,7 @@
 ## All CLI commands
 
 Command syntax meaning:
- - `[]` - optional
+ - `[]` - optional argument
  - `<>` - parameter name
 
 | Command  | Description | Comment |
