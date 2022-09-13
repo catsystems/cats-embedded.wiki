@@ -1,5 +1,3 @@
-# Getting Started
-
 ### [1. Installation](Installation)
 
 Here its explained how to install the Graphical User Interface and the DFU driver for flashing new software.
