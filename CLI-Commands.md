@@ -13,7 +13,7 @@
 | get <variable>           | Get a variable value | |
 | help [\<command name\>]    | Display all commands with a description | |
 | ls [\<path\>]              | List all files in current working directory | |
-| reboot                   | Reboot the computer; this command does not save the changed settings by itself | |
+| reboot                   | Reboot the computer | This command does not save the changed settings by itself |
 | rec_info                 | Get information about flash usage | |
 | rm [\<path\>]              | Remove a file | |
 | save                     | Save flight configuration | |
