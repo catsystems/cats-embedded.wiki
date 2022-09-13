@@ -26,9 +26,7 @@
  - [Rocket Flights](Testing-Rocket-Flights)
  - [Simulations](Testing-Simulations)
 
-# [CLI Commands](CLI Commands)
-
- - [CATS CLI Commands](CLI-Commands)
+# [CLI Commands](CLI-Commands)
 
 # [Configuration](Configuration)
 
