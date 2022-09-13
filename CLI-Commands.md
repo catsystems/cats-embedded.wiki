@@ -14,8 +14,10 @@
 | flight_dump <flight_id>  | Print a specific flight in binary format | |
 | flight_parse <flight_id> | Print a specific flight in a human-readable format | |
 | get <variable>           | Get a variable value | |
-| help [\<command name\>]    | Display all commands with a description | |
-| ls [\<path\>]              | List all files in current working directory | |
+| help [\<command name\>]  | Display all commands with a description | |
+| lfs_format               | Reformat flash file system | |
+| log_enable               | Enable log output on the terminal | |
+| ls [\<path\>]            | List all files in current working directory | |
 | reboot                   | Reboot the computer | This command does not save the changed settings by itself |
 | rec_info                 | Get information about flash usage | |
 | rm [\<path\>]              | Remove a file | |
