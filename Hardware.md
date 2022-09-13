@@ -1,6 +1,6 @@
 ### [CATS Orion](CATS-Orion)
 
-This is our first board and the flagship model in term of redundancy. It can actuate up to 3 Pyros, 2 Servos and 2 General Purpose IO's. It uses two IMUs, 3 Barometers and 1 high-G accelerometer. Additionally, it has a magnetometer which is only being logged.
+This is our first board and the flagship model in terms of redundancy. It can actuate up to 3 Pyros, 2 Servos and 2 General Purpose IOs. It uses two IMUs, 3 Barometers and 1 high-G accelerometer. Additionally, it has a magnetometer which is only being logged.
 
 ### [CATS Vega](CATS-Vega)
 
