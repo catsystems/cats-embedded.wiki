@@ -1,5 +1,9 @@
 ## All CLI commands
 
+Command syntax meaning:
+`[]` - optional
+`<>` - parameter name
+
 | Command  | Description | Comment |
 | ------------------------ | ---------------------------- | ------------- |
 | bl                       | Put the board into DFU mode  | |
