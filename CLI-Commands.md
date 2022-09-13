@@ -1,7 +1,7 @@
 ## All CLI commands
 
-| Command  | Description | Comment 
-| ------------- | ------------- | |
+| Command  | Description | Comment |
+| ------------- | ------------- | ------------- |
 | bl            | Put the board into DFU mode  | |
 | cd <path>            | Change the current working directory  | |
 | config        | Print the flight config in a human-readable format  | |
