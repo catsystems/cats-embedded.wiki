@@ -12,12 +12,12 @@
 | flight_parse <flight_id> | Print a specific flight in a human-readable format | |
 | get <variable>           | Get a variable value | |
 | help [\<command name\>]    | Display all commands with a description | |
-| ls [<path>]              | List all files in current working directory | |
+| ls [\<path\>]              | List all files in current working directory | |
 | reboot                   | Reboot the computer; this command does not save the changed settings by itself | |
 | rec_info                 | Get information about flash usage | |
-| rm [<path>]              | Remove a file | |
+| rm [\<path\>]              | Remove a file | |
 | save                     | Save flight configuration | |
-| set [<variable>=<value>] | Set a variable | |
+| set [\<variable\>=\<value\>] | Set a variable | |
 | stats <flight_id>        | Print flight stats | |
 | status                   | Show current sensor data, flight phase and other important information | |
 | version                  | Show the firmware version | |
