@@ -10,7 +10,7 @@ Here you can find all information about how to install our configurator GUI and 
 
 ### [2. Hardware](Hardware)
 
-In this section, our two current boards, CATS Vega and CATS Orion are described. Here you can find the full list of features capabilities of the boards in and also how to mount the board in your rocket.
+In this section, our current board, CATS Vega is described. Here you can find the full list of features capabilities of the boards in and also how to mount the board in your rocket.
 
 ### [3. Software](Software)
 
