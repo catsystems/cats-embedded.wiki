@@ -10,7 +10,6 @@
 
 # [Hardware](Hardware)
 
- - [CATS Orion](CATS-Orion)
  - [CATS Vega](CATS-Vega)
 
 # [Software](Software)
